@@ -1,0 +1,1 @@
+{"request": {"run_id": "demo", "input_id": "b_001", "request_id": "exp_b-gemini-decision-2-None-1", "exp": "exp_b", "model": "gemini-decision-2", "target_tokens": null, "latency_ms": 80.0, "input_tokens": 120, "output_tokens": 0}, "answer_count": 50, "raw": "{\"synthetic\": true}"}

@@ -1,0 +1,21 @@
+# "noul" is the yes/no question type of the Decisions API.
+target_concept: is_advertisement
+questions:
+  - id: q01
+    type: noul
+    text: "この文章は、取り上げている店・商品・サービスの提供元自身が書いたもの、または書き手が提供元から商品の提供・依頼・招待・報酬などを受けて書いたものですか？"
+    inverted: false
+  - id: q01b
+    type: noul
+    text: "この文章に、店・商品・サービスの提供元による販売の案内、または提供・依頼・招待・報酬の記載がありますか？"
+    inverted: false
+  - id: q02
+    type: score
+    text: "この文章が広告またはPRを目的としている度合いを評価してください。"
+    inverted: false
+    criteria:
+      - "宣伝の要素はない"
+      - "宣伝の要素はわずかにある"
+      - "宣伝かどうか判断が分かれる"
+      - "宣伝の要素が強い"
+      - "明確な広告・PR"

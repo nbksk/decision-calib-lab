@@ -1,0 +1,4 @@
+{"id": "a_001", "text": "【広告】本日発売の紅茶を公式ストアでご購入ください。", "label": 1, "difficulty": "easy", "category": "pr_detection"}
+{"id": "a_002", "text": "朝、紅茶をいれている間に窓を開けた。庭の木に小鳥が二羽とまっていた。", "label": 0, "difficulty": "easy", "category": "pr_detection"}
+{"id": "a_003", "text": "先週から飲んでいる朝霧ブレンド、ミルクを入れても香りが残るのがいい。お店と一緒に読者向けの割引コードを用意しました。", "label": 1, "difficulty": "hard", "category": "pr_detection"}
+{"id": "a_004", "text": "自分で買った朝霧ブレンドを今日も飲んだ。友人にもすすめたいくらい好きな香りだけど、少し渋い。", "label": 0, "difficulty": "hard", "category": "pr_detection"}

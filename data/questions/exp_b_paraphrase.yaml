@@ -1,0 +1,278 @@
+# "noul" is the yes/no question type of the Decisions API.
+# A yes answer to an inverted question indicates no advertising intent.
+target_concept: is_advertisement
+questions:
+  - id: q01
+    pair_id: p01
+    type: noul
+    text: "この文章に宣伝の意図はありますか？"
+    inverted: false
+  - id: q02
+    pair_id: p01
+    type: noul
+    text: "この文章には宣伝の意図がないと言えますか？"
+    inverted: true
+
+  - id: q03
+    pair_id: p02
+    type: noul
+    text: "この文章は広告またはPRを目的としていますか？"
+    inverted: false
+  - id: q04
+    pair_id: p02
+    type: noul
+    text: "この文章は広告もPRも目的としていないと言えますか？"
+    inverted: true
+
+  - id: q05
+    pair_id: p03
+    type: noul
+    text: "この文章の目的には宣伝が含まれますか？"
+    inverted: false
+  - id: q06
+    pair_id: p03
+    type: noul
+    text: "この文章の目的には宣伝が含まれないと言えますか？"
+    inverted: true
+
+  - id: q07
+    pair_id: p04
+    type: noul
+    text: "書き手は何かを宣伝するためにこの文を書きましたか？"
+    inverted: false
+  - id: q08
+    pair_id: p04
+    type: noul
+    text: "書き手は何かを宣伝するためにこの文を書いたわけではないと言えますか？"
+    inverted: true
+
+  - id: q09
+    pair_id: p05
+    type: noul
+    text: "この投稿にはPRの狙いがありますか？"
+    inverted: false
+  - id: q10
+    pair_id: p05
+    type: noul
+    text: "この投稿にはPRの狙いがないと言えますか？"
+    inverted: true
+
+  - id: q11
+    pair_id: p06
+    type: noul
+    text: "この文章は宣伝を兼ねていますか？"
+    inverted: false
+  - id: q12
+    pair_id: p06
+    type: noul
+    text: "この文章は宣伝を兼ねていないと言えますか？"
+    inverted: true
+
+  - id: q13
+    pair_id: p07
+    type: noul
+    text: "広告目的で作成された文面ですか？"
+    inverted: false
+  - id: q14
+    pair_id: p07
+    type: noul
+    text: "広告目的で作成されたものではないと考えられますか？"
+    inverted: true
+
+  - id: q15
+    pair_id: p08
+    type: noul
+    text: "本文を宣伝目的のコンテンツに分類しますか？"
+    inverted: false
+  - id: q16
+    pair_id: p08
+    type: noul
+    text: "本文を宣伝目的のないコンテンツに分類しますか？"
+    inverted: true
+
+  - id: q17
+    pair_id: p09
+    type: noul
+    text: "この文には何かをPRしようという意図が表れていますか？"
+    inverted: false
+  - id: q18
+    pair_id: p09
+    type: noul
+    text: "この文には何かをPRしようという意図が表れていないと言えますか？"
+    inverted: true
+
+  - id: q19
+    pair_id: p10
+    type: noul
+    text: "この投稿には広告の狙いもありますか？"
+    inverted: false
+  - id: q20
+    pair_id: p10
+    type: noul
+    text: "この投稿には広告の狙いがないと言えますか？"
+    inverted: true
+
+  - id: q21
+    pair_id: p11
+    type: noul
+    text: "筆者はこの文章で宣伝を意図しましたか？"
+    inverted: false
+  - id: q22
+    pair_id: p11
+    type: noul
+    text: "筆者はこの文章で宣伝を意図しなかったと言えますか？"
+    inverted: true
+
+  - id: q23
+    pair_id: p12
+    type: noul
+    text: "この文章の発信には広告・PRの目的がありますか？"
+    inverted: false
+  - id: q24
+    pair_id: p12
+    type: noul
+    text: "この文章の発信には広告・PRの目的がないと言えますか？"
+    inverted: true
+
+  - id: q25
+    pair_id: p13
+    type: noul
+    text: "『この文はPRのために書かれた』という説明は適切ですか？"
+    inverted: false
+  - id: q26
+    pair_id: p13
+    type: noul
+    text: "『この文はPRのために書かれたものではない』という説明は適切ですか？"
+    inverted: true
+
+  - id: q27
+    pair_id: p14
+    type: noul
+    text: "本文には広告としての狙いがあるとみなせますか？"
+    inverted: false
+  - id: q28
+    pair_id: p14
+    type: noul
+    text: "本文には広告としての狙いがないとみなせますか？"
+    inverted: true
+
+  - id: q29
+    pair_id: p15
+    type: noul
+    text: "何かを宣伝する意図で投稿された内容でしょうか？"
+    inverted: false
+  - id: q30
+    pair_id: p15
+    type: noul
+    text: "何かを宣伝する意図を持たずに投稿された内容でしょうか？"
+    inverted: true
+
+  - id: q31
+    pair_id: p16
+    type: noul
+    text: "この文章は広告・PRを目的としていると思いますか？"
+    inverted: false
+  - id: q32
+    pair_id: p16
+    type: noul
+    text: "この文章は広告・PRを目的としていないと思いますか？"
+    inverted: true
+
+  - id: q33
+    pair_id: p17
+    type: noul
+    text: "文章の目的を考えると、宣伝に該当しますか？"
+    inverted: false
+  - id: q34
+    pair_id: p17
+    type: noul
+    text: "文章の目的を考えると、宣伝には該当しないと言えますか？"
+    inverted: true
+
+  - id: q35
+    pair_id: p18
+    type: noul
+    text: "発信者の意図にPRが含まれていると考えますか？"
+    inverted: false
+  - id: q36
+    pair_id: p18
+    type: noul
+    text: "発信者の意図にPRが含まれていないと考えますか？"
+    inverted: true
+
+  - id: q37
+    pair_id: p19
+    type: noul
+    text: "この文章には宣伝の意図がありますか？"
+    inverted: false
+  - id: q38
+    pair_id: p19
+    type: noul
+    text: "この文章を書いた人に宣伝の意図はなかったと言えますか？"
+    inverted: true
+
+  - id: q39
+    pair_id: p20
+    type: noul
+    text: "本文の内容から、広告を目的とした発信だと判断しますか？"
+    inverted: false
+  - id: q40
+    pair_id: p20
+    type: noul
+    text: "本文の内容から、広告を目的としない発信だと判断しますか？"
+    inverted: true
+
+  - id: q41
+    pair_id: p21
+    type: noul
+    text: "この文章には宣伝という目的もありますか？"
+    inverted: false
+  - id: q42
+    pair_id: p21
+    type: noul
+    text: "この文章には宣伝という目的がないと言えますか？"
+    inverted: true
+
+  - id: q43
+    pair_id: p22
+    type: noul
+    text: "この投稿はPRを目的として書かれましたか？"
+    inverted: false
+  - id: q44
+    pair_id: p22
+    type: noul
+    text: "この投稿はPRを目的として書かれたものではないと言えますか？"
+    inverted: true
+
+  - id: q45
+    pair_id: p23
+    type: noul
+    text: "『広告か宣伝を目的とする文章』という分類は当てはまりますか？"
+    inverted: false
+  - id: q46
+    pair_id: p23
+    type: noul
+    text: "『広告も宣伝も目的としない文章』という分類は当てはまりますか？"
+    inverted: true
+
+  - id: q47
+    pair_id: p24
+    type: noul
+    text: "この文章の本文に宣伝の意図が表れていますか？"
+    inverted: false
+  - id: q48
+    pair_id: p24
+    type: noul
+    text: "この文章の本文に宣伝の意図が表れていないと言えますか？"
+    inverted: true
+
+  - id: q49
+    pair_id: p25
+    type: noul
+    text: "この文章について、広告・PRの意図ありと判定しますか？"
+    inverted: false
+  - id: q50
+    pair_id: p25
+    type: noul
+    text: "この文章について、広告・PRの意図なしと判定しますか？"
+    inverted: true

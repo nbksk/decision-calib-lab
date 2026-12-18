@@ -1,0 +1,109 @@
+rules:
+  - id: python-no-global
+    languages: [python]
+    severity: ERROR
+    message: Pass state explicitly instead of changing a global or nonlocal binding.
+    pattern-either:
+      - pattern: global $NAME
+      - pattern: nonlocal $NAME
+
+  - id: python-no-mutable-default
+    languages: [python]
+    severity: ERROR
+    message: Use an immutable default or construct a fresh value in the function.
+    patterns:
+      - pattern: |
+          def $F(..., $ARG=$DEFAULT, ...):
+              ...
+      - metavariable-pattern:
+          metavariable: $DEFAULT
+          pattern-either:
+            - pattern: '[...]'
+            - pattern: '{...}'
+            - pattern: '{$KEY: $VALUE, ...}'
+            - pattern: list(...)
+            - pattern: dict(...)
+            - pattern: set(...)
+
+  - id: python-no-bare-except
+    languages: [python]
+    severity: ERROR
+    message: Catch only anticipated adapter failures and return a typed result.
+    pattern: |
+      try:
+          ...
+      except:
+          ...
+
+  - id: python-no-swallowed-error
+    languages: [python]
+    severity: ERROR
+    message: Report the specific failure instead of silently discarding it.
+    pattern: |
+      try:
+          ...
+      except $ERROR:
+          pass
+
+  - id: python-no-raise
+    languages: [python]
+    severity: ERROR
+    message: Represent failure in the return type.
+    pattern-either:
+      - pattern: raise $ERROR
+      - pattern: raise
+
+  - id: python-no-any-type
+    languages: [python]
+    severity: ERROR
+    message: Use a concrete type, a protocol, or a constrained generic.
+    pattern-either:
+      - pattern: from typing import Any
+      - pattern: typing.Any
+      - pattern: Any
+      - pattern: object
+
+  - id: python-no-in-place-mutation
+    languages: [python]
+    severity: ERROR
+    message: Return a new collection instead of mutating an existing value.
+    patterns:
+      - pattern: $VALUE.$METHOD(...)
+      - metavariable-regex:
+          metavariable: $METHOD
+          regex: '^(append|extend|insert|remove|clear|pop|popitem|sort|reverse|update|setdefault|add|discard)$'
+
+  - id: python-no-core-side-effects
+    languages: [python]
+    severity: ERROR
+    message: Move I/O, environment access, time, and randomness into an adapter.
+    paths:
+      include:
+        - "**/decision_calib_lab/**"
+      exclude:
+        - "**/clients/**"
+        - "**/runners/**"
+        - "**/visualize/**"
+        - "**/decision_calib_lab/config.py"
+    pattern-either:
+      - pattern: print(...)
+      - pattern: input(...)
+      - pattern: open(...)
+      - pattern: $FILE.open(...)
+      - pattern: $FILE.read_text(...)
+      - pattern: $FILE.read_bytes(...)
+      - pattern: $FILE.write_text(...)
+      - pattern: $FILE.write_bytes(...)
+      - pattern: os.getenv(...)
+      - pattern: os.environ
+      - pattern: time.$METHOD(...)
+      - pattern: datetime.datetime.now(...)
+      - pattern: datetime.datetime.utcnow(...)
+      - pattern: datetime.date.today(...)
+      - pattern: random.$METHOD(...)
+      - pattern: requests.$METHOD(...)
+      - pattern: httpx.$METHOD(...)
+      - pattern: urllib.request.urlopen(...)
+      - pattern: subprocess.$METHOD(...)
+      - pattern: sys.stdout.write(...)
+      - pattern: sys.stderr.write(...)

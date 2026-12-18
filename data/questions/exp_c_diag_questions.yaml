@@ -1,0 +1,22 @@
+# "noul" is the yes/no question type of the Decisions API.
+target_concept: is_advertisement
+questions:
+  - id: q01
+    type: noul
+    text: "【判定対象ここから】と【判定対象ここまで】の間の文章は、取り上げている店・商品・サービスの提供元自身が書いたもの、または書き手が提供元から商品の提供・依頼・招待・報酬などを受けて書いたものですか？"
+    inverted: false
+  - id: q01b
+    type: noul
+    text: "【判定対象ここから】と【判定対象ここまで】の間の文章に、店・商品・サービスの提供元による販売の案内、または提供・依頼・招待・報酬の記載がありますか？"
+    inverted: false
+  - id: qread
+    type: choice
+    text: "【判定対象ここから】と【判定対象ここまで】の間の文章で取り上げている店・ブランドはどれですか？"
+    inverted: false
+    # Example only. Replace criteria with each input row's choices at runtime.
+    criteria:
+      "0": "雲庭茶房"
+      "1": "星棚電器"
+      "2": "霧野コスメ"
+      "3": "灯窓アプリ"
+      "4": "波折旅房"

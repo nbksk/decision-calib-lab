@@ -1,0 +1,1 @@
+{"answers":{"q01":{"confidence":0.9,"noul":0.8,"type":"noul"},"q02":{"confidence":0.8,"legend":{"0":"0","1":"1","2":"2","3":"3","4":"4"},"probabilities":{"0":0.0,"1":0.0,"2":0.5,"3":0.5,"4":0.0},"score":2.5,"type":"score"}},"usage":{"total_input_tokens":101,"total_output_tokens":0}}
